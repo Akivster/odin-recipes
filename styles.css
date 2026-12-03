@@ -1,0 +1,55 @@
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-left: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2,
+.home {
+    width: fit-content;
+    padding: 3px;
+}
+
+img {
+    display: block;
+    border: 5px solid black;
+    margin-bottom: 50px;
+    margin-inline: auto;
+    
+}
+
+h2 {
+    width: fit-content;
+    background-color: lightblue;
+    border: 5px solid black;
+    padding: 2px;
+}
+
+ul,
+ol {
+    border: 5px solid black;
+    width: fit-content;
+    padding: 40px;
+}
+
+.description {
+
+    margin-bottom: 30px;
+    background-color: plum;
+    border: 5px solid black;
+    padding: 15px;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.home {
+    display: block;
+    margin-top: 200px;
+    border: 2px solid red;
+    padding: 3px;
+}
